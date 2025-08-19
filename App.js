@@ -25,9 +25,8 @@ class Inputs extends Component {
         <Text style={styles.title}>VU Sports Society</Text>
 
         <Image 
-          style={{ width: 100, height: 100 }}
-          source={{ uri: "https://1drv.ms/i/c/86a16https://1drv.ms/i/c/8https://www.flaticon.com/free-icon/group_4155624?term=society+sports&page=1&position=9&origin=search&related_id=41556246a1651e4749a5d7/EWi8TfcrNBhJvV3Oz5GSlQoBgCuzu7SIu5T5Yg-K1w68OQ?e=rPr0KH51e4749a5d7/EWi8TfcrNBhJvV3Oz5GSlQoBgCuzu7SIu5T5Yg-K1w68OQ?e=TtCKM5" }}
-          style={styles.logo} />
+          style={styles.logo}
+          source={require('./images/group.png')} />
         <TextInput
           style={styles.input}
           placeholder="Email"
